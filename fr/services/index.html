@@ -168,24 +168,26 @@ transform:translateY(-5px);
     <header class="fixed w-full z-50 bg-white border-b border-gray-100">
         <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-[10px] tracking-[0.2em] uppercase">
     <div class="flex items-center space-x-5">
-        <img src="Assets/logoll.png" alt="Logo" class="h-10 md:h-12 w-auto object-contain">
-        <a href="index.html" class="font-medium tracking-[0.3em]">Louis Leroy</a>
+        <img src="/Assets/logoll.png" alt="Logo" class="h-10 md:h-12 w-auto object-contain">
+        <a href="/fr/" class="font-medium tracking-[0.3em]">Louis Leroy</a>
     </div>
     <div class="hidden md:flex items-center space-x-8">
-        <a href="index.html" class="font-light hover:font-bold transition-all">Homepage</a>
-        <a href="videography.html" class="font-light">Videography</a> <!-- GRAS ICI -->
-        <a href="photography.html" class="font-light hover:font-bold transition-all">Photography</a>
-        <a href="about.html" class="font-light hover:font-bold transition-all">About Me</a>
-        <a href="testimonials.html" class="font-light hover:font-bold transition-all">Testimonials</a>
-        <a href="services.html" class="font-bold hover:font-bold transition-all">Services</a>
-        <a href="contact.html" class="font-light hover:font-bold transition-all">Contact</a>
+        <a href="/fr/" class="font-light hover:font-bold transition-all">Accueil</a>
+        <a href="/fr/videography/" class="font-light">Vidéos</a> <!-- GRAS ICI -->
+        <a href="/fr/photography/" class="font-light hover:font-bold transition-all">Photos</a>
+        <a href="/fr/about/" class="font-light hover:font-bold transition-all">À propos</a>
+        <a href="/fr/testimonials/" class="font-light hover:font-bold transition-all">Témoignages</a>
+        <a href="/fr/services/" class="font-bold hover:font-bold transition-all">Services</a>
+        <a href="/fr/contact/" class="font-light hover:font-bold transition-all">Contact</a>
 
-          <!-- Language selector -->
-            <div class="flex items-center space-x-2 ml-2 tracking-normal">
-                    <span class="font-bold border border-[#495d74] rounded px-2 py-1">EN</span>
-                    <span class="text-gray-300">|</span>
-                     <a href="fr/services.html" class="font-light hover:font-bold transition-all">FR</a>
-            </div>
+           <!-- Language selector -->
+    <div class="flex items-center space-x-2 ml-2 tracking-normal">
+        <a href="/services/" class="font-light hover:font-bold transition-all">EN</a>
+        <span class="text-gray-300">|</span>
+        <span class="font-bold border border-[#495d74] rounded px-2 py-1">FR</span>
+    </div>
+
+
     </div>
 
     <div class="md:hidden cursor-pointer z-[110] space-y-1.5" onclick="toggleMenu()">
@@ -195,18 +197,18 @@ transform:translateY(-5px);
 </nav>
 
 <div id="mobile-menu" class="fixed inset-0 bg-white z-[105] flex flex-col items-center justify-center space-y-8 opacity-0 pointer-events-none transition-all duration-500">
-    <a href="index.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Homepage</a>
-    <a href="videography.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Videography</a>
-    <a href="photography.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Photography</a>
-    <a href="about.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">About Me</a>
-    <a href="testimonials.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Testimonials</a>
-    <a href="services.html" class="text-sm tracking-[0.4em] uppercase font-bold" onclick="toggleMenu()">Services</a>
-    <a href="contact.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Contact</a>
+    <a href="/fr/index/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Accueil</a>
+    <a href="/fr/videography/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Vidéos</a>
+    <a href="/fr/photography/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Photos</a>
+    <a href="/fr/about/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">À propos</a>
+    <a href="/fr/testimonials/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Témoignages</a>
+    <a href="s/fr/ervices/" class="text-sm tracking-[0.4em] uppercase font-bold" onclick="toggleMenu()">Services</a>
+    <a href="/fr/contact/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Contact</a>
 
 <div class="flex items-center space-x-4 mt-4 text-sm tracking-[0.3em] uppercase">
-    <span class="font-bold">EN</span>
+    <a href="/services/" class="font-light">EN</a>
     <span class="text-gray-300">|</span>
-    <a href="fr/services.html" class="font-light">FR</a>
+    <span class="font-bold">FR</span>
 </div>
 
 </div>
@@ -225,7 +227,7 @@ Services
 </h1>
 
 <p class="text-[11px] uppercase tracking-[0.35em] text-gray-500">
-Helping tell stories and create visuals that connect with people
+Je vous aide à créer du contenu visuel engageant pour vous rapprocher de votre audiance et l'élargir.
 </p>
 
 <div class="section-divider"></div>
@@ -243,11 +245,11 @@ Helping tell stories and create visuals that connect with people
 <div class="service-card text-center">
 
 <h3 class="text-lg uppercase tracking-[0.2em] mb-2 font-heading">
-Social Media Video
+Réseaux sociaux
 </h3>
 
 <p class="text-[11px] tracking-[0.3em] uppercase text-gray-400 mb-8">
-includes
+Comprend
 
 <ul class="text-[15px] font-light leading-7 text-gray-600 space-y-3 text-left inline-block">
 
@@ -255,40 +257,40 @@ includes
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Up to 2h shooting session</span>
+<span>Jusqu'à 2h de tournage</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Drone footage included</span>
+<span>Plans drones inclus</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>1 cinematic video (20–40s)</span>
+<span>1 vidéo cinématique (20–40s)</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Vertical format for social media</span>
+<span>Format vertical pour les réseaux</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Color grading & licensed music</span>
+<span>Étalonnage et musique sous licence</span>
 </li>
 
 </ul>
 
-<a href="contact.html" class="cta">Get a quote</a>
+<a href="/fr/contact/" class="cta">Obtenez un devis</a>
 
 </div>
 
@@ -298,11 +300,11 @@ includes
 <div class="service-card popular text-center">
 
 <h3 class="text-lg uppercase tracking-[0.2em] mb-2 font-heading">
-Business Promo
+Vidéo promotionnelle
 </h3>
 
 <p class="text-[11px] tracking-[0.3em] uppercase text-gray-400 mb-8">
-includes
+Comprend
 </p>
 
 <ul class="text-[15px] font-light leading-7 text-gray-600 space-y-3 text-left inline-block">
@@ -311,40 +313,40 @@ includes
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Up to 4h shooting session</span>
+<span>Jusqu'à 4h de tournage</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Drone footage included</span>
+<span>Plans drone inclus</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>1 promotional video (60–90s)</span>
+<span>1 vidéo promotionnelle (60–90s)</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>1 vertical version for social media</span>
+<span>1 vidéo verticale pour les réseaux sociaux</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Color grading, sound design & music</span>
+<span>Étalonnage, sound design & musique</span>
 </li>
 
 </ul>
 
-<a href="contact.html" class="cta">Get a quote</a>
+<a href="/fr/contact/" class="cta">Obtenez un devis</a>
 
 </div>
 
@@ -354,7 +356,7 @@ includes
 <div class="service-card text-center">
 
 <h3 class="text-lg uppercase tracking-[0.2em] mb-2 font-heading">
-Brand Story
+Film d'entreprise
 </h3>
 
 <p class="text-[11px] tracking-[0.3em] uppercase text-gray-400 mb-8">
@@ -367,41 +369,41 @@ includes
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Full-day shooting experience</span>
+<span>Journée complète de tournage</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Drone footage included</span>
+<span>Plans drone inclus</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>1 cinematic brand film (2–3 min)</span>
+<span>1 film cinématographique (2–3 min)</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>2 vertical social media edits</span>
+<span>2 versions verticales pour les réseaux</span>
 </li>
 
 <li class="flex items-start gap-3">
 <svg class="w-4 h-4 mt-[3px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 <path d="M5 13l4 4L19 7"/>
 </svg>
-<span>Color grading, sound design & music
+<span>Étalonnage, sound design & musique
 </span>
 </li>
 
 </ul>
 
-<a href="contact.html" class="cta">Get a quote</a>
+<a href="/fr/contact/" class="cta">Obtenez un devis</a>
 
 </div>
 
@@ -413,15 +415,15 @@ includes
 <div class="text-center mt-24">
 
 <p class="text-[11px] uppercase tracking-[0.35em] text-gray-700">
-These packages are designed to give you an idea of what we can create together. <br><br>
-Every project is unique and fully tailored to your needs.
+Ces packages ont pour objectif de vous donner une idée de que nous pouvons créer enssemble.<br><br>
+Chaque projet est unique et entièrement taillé selon vos besoins. 
 </p>
 
 
 
    <div class="mt-12 w-full text-center">
-                    <a href="contact.html" class="group relative inline-block text-[10px] uppercase tracking-[0.3em] font-medium text-gray-900 pb-2">
-                        Let's discuss your vision
+                    <a href="/fr/contact/" class="group relative inline-block text-[10px] uppercase tracking-[0.3em] font-medium text-gray-900 pb-2">
+                        Parlons de votre projet
                         <span class="absolute bottom-0 left-0 w-full h-[1px] overflow-hidden">
                             <span class="absolute inset-0 w-full h-full bg-gray-900 transform transition-transform duration-500 ease-in-out group-hover:translate-x-full"></span>
                             <span class="absolute inset-0 w-full h-full bg-gray-300 transform -translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0"></span>
@@ -450,8 +452,8 @@ Every project is unique and fully tailored to your needs.
   <circle cx="12" cy="12" r="8"/>
   <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
 </svg>
-        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Meeting</h3>
-        <p class="text-sm text-gray-500">Discuss vision and goals</p>
+        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Première réunion</h3>
+        <p class="text-sm text-gray-500">Échange sur votre vission et objectif</p>
       </div>
 
       <!-- Planning -->
@@ -460,8 +462,8 @@ Every project is unique and fully tailored to your needs.
   <rect x="3" y="5" width="18" height="14" rx="2"/>
   <path d="M3 10h18M9 5v14"/>
 </svg>
-        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Planning</h3>
-        <p class="text-sm text-gray-500">Creative direction & shot list</p>
+        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Planification</h3>
+        <p class="text-sm text-gray-500">Direction artistique et liste de plans</p>
       </div>
 
       <!-- Shooting -->
@@ -470,8 +472,8 @@ Every project is unique and fully tailored to your needs.
   <rect x="4" y="7" width="12" height="10" rx="2"/>
   <path d="M16 10l4-2v8l-4-2z"/>
 </svg>
-        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Shooting</h3>
-        <p class="text-sm text-gray-500">Capturing cinematic footage</p>
+        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">tournage</h3>
+        <p class="text-sm text-gray-500">Prises de vues caméra et/ou drone</p>
       </div>
 
       <!-- Editing -->
@@ -480,8 +482,8 @@ Every project is unique and fully tailored to your needs.
   <path stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
     d="M4 12h2M8 9v6M12 7v10M16 9v6M20 12h2"/>
 </svg>
-        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Editing</h3>
-        <p class="text-sm text-gray-500">Color grading and sound design</p>
+        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Postproduction</h3>
+        <p class="text-sm text-gray-500">Montage, étalonnage, mixage son et musique</p>
       </div>
 
       <!-- Delivery -->
@@ -489,8 +491,8 @@ Every project is unique and fully tailored to your needs.
         <svg class="mx-auto mb-4 w-8 h-8 text-gray-800" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
   <path d="M5 13l4 4L19 7"/>
 </svg>
-        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Delivery</h3>
-        <p class="text-sm text-gray-500">Export and revisions</p>
+        <h3 class="text-[11px] uppercase tracking-[0.25em] font-semibold mb-2">Livraison</h3>
+        <p class="text-sm text-gray-500">Export et revisions</p>
       </div>
 
     </div>
@@ -501,7 +503,7 @@ Every project is unique and fully tailored to your needs.
 </section>
 
 <footer class="py-8 text-center text-[9px] uppercase tracking-widest text-gray-400 border-t border-gray-100">
-        &copy; 2026 Louis Leroy. All rights reserved.
+        &copy; 2026 Louis Leroy. Tous droits réservés.
     </footer>
 
 

@@ -41,25 +41,26 @@
   <header class="fixed w-full z-50 bg-white border-b border-gray-100">
 <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-[10px] tracking-[0.2em] uppercase">
 <div class="flex items-center space-x-5">
-<img src="Assets/logoll.png" alt="Logo" id="header-logo" class="h-10 md:h-12 w-auto object-contain transition-all">
-<a href="index.html" class="font-medium tracking-[0.3em]">Louis Leroy</a>
+<img src="/Assets/logoll.png" alt="Logo" id="header-logo" class="h-10 md:h-12 w-auto object-contain transition-all">
+<a href="/fr/" class="font-medium tracking-[0.3em]">Louis Leroy</a>
 </div>
 
 <div class="hidden md:flex items-center space-x-8">
-<a href="index.html" class="font-light hover:font-bold transition-all duration-200">Homepage</a>
-<a href="videography.html" class="font-bold hover:font-bold transition-all duration-200">Videography</a>
-<a href="photography.html" class="font-light">Photography</a>
-<a href="about.html" class="font-light hover:font-bold transition-all duration-200">About Me</a>
-<a href="testimonials.html" class="font-light hover:font-bold transition-all duration-200">Testimonials</a>
-<a href="services.html" class="font-light hover:font-bold transition-all">Services</a>
-<a href="contact.html" class="font-light hover:font-bold transition-all duration-200">Contact</a>
+<a href="/fr/" class="font-light hover:font-bold transition-all duration-200">Accueil</a>
+<a href="/fr/videography/" class="font-bold hover:font-bold transition-all duration-200">Vidéos</a>
+<a href="/fr/photography/" class="font-light">Photos</a>
+<a href="/fr/about/" class="font-light hover:font-bold transition-all duration-200">À propos</a>
+<a href="/fr/testimonials/" class="font-light hover:font-bold transition-all duration-200">Témoignages</a>
+<a href="/fr/services/" class="font-light hover:font-bold transition-all">Services</a>
+<a href="/fr/contact/" class="font-light hover:font-bold transition-all duration-200">Contact</a>
 
-  <!-- Language selector -->
-            <div class="flex items-center space-x-2 ml-2 tracking-normal">
-                <span class="font-bold border border-[#495d74] rounded px-2 py-1">EN</span>
-                    <span class="text-gray-300">|</span>
-                     <a href="fr/videography.html" class="font-light hover:font-bold transition-all">FR</a>
-            </div>
+          <!-- Language selector -->
+    <div class="flex items-center space-x-2 ml-2 tracking-normal">
+        <a href="/videography/" class="font-light hover:font-bold transition-all">EN</a>
+        <span class="text-gray-300">|</span>
+        <span class="font-bold border border-[#495d74] rounded px-2 py-1">FR</span>
+    </div>
+
 
 </div>
 
@@ -70,18 +71,18 @@
 </nav>
 
 <div id="mobile-menu" class="fixed inset-0 bg-white z-[105] flex flex-col items-center justify-center space-y-8 opacity-0 pointer-events-none transition-all duration-500">
-<a href="index.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Homepage</a>
-<a href="videography.html" class="text-sm tracking-[0.4em] uppercase font-bold" onclick="toggleMenu()">Videography</a>
-<a href="photography.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Photography</a>
-<a href="about.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">About Me</a>
-<a href="testimonials.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Testimonials</a>
-<a href="services.html" class="text-sm tracking-[0.4em] uppercase" onclick="toggleMenu()">Services</a>
-<a href="contact.html" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Contact</a>
+<a href="/fr/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Accueil</a>
+<a href="/fr/videography/" class="text-sm tracking-[0.4em] uppercase font-bold" onclick="toggleMenu()">Vidéos</a>
+<a href="/fr/photography/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Photos</a>
+<a href="/fr/about/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">À propos</a>
+<a href="/fr/testimonials/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Témoignages</a>
+<a href="/fr/services/" class="text-sm tracking-[0.4em] uppercase" onclick="toggleMenu()">Services</a>
+<a href="/fr/contact/" class="text-sm tracking-[0.4em] uppercase font-light" onclick="toggleMenu()">Contact</a>
 
 <div class="flex items-center space-x-4 mt-4 text-sm tracking-[0.3em] uppercase">
-    <span class="font-bold">EN</span>
+    <a href="/videography/" class="font-light">EN</a>
     <span class="text-gray-300">|</span>
-    <a href="fr/videography.html" class="font-light">FR</a>
+    <span class="font-bold">FR</span>
 </div>
 
 </div>
@@ -93,10 +94,10 @@
         <!-- INTRO -->
         <section class="text-center mb-16 fade-in">
             <h1 class="text-3xl md:text-5xl font-light uppercase tracking-[0.2em] md:tracking-[0.25em] mb-4 font-heading text-center">
-                Videography
+                Vidéos
             </h1>
             <p class="text-[10px] md:text-[11px] uppercase tracking-[0.3em] text-gray-500">
-                Discover some of my recent projects
+                Découvrez certains de mes récents projets
             </p>
         </section>
         
@@ -109,7 +110,7 @@
      onclick="loadVideo('video-container-1', 'hW-lz9BGl2o')">
      
     <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/catchafish.webp" 
+        <img src="/Assets/miniatures_video/catchafish.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -156,7 +157,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-2" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-2', 'CsU0UoWpjqs')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/boatwhangawebp.webp" 
+        <img src="/Assets/miniatures_video/boatwhangawebp.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -202,7 +203,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-3" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-3', 'Sln3xrkLhWE')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/surfwhiritoa.webp" 
+        <img src="/Assets/miniatures_video/surfwhiritoa.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -245,7 +246,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-4" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-4', 'eghDaCVFzN8')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/crosshilldomes.webp" 
+        <img src="/Assets/miniatures_video/crosshilldomes.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -289,7 +290,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-5" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-5', 'smPEPosCEz0')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/domehawea.webp" 
+        <img src="/Assets/miniatures_video/domehawea.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -333,7 +334,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-6" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-6', 'QGMgpiOtIkI')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/lakehaweastation.webp" 
+        <img src="/Assets/miniatures_video/lakehaweastation.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -377,7 +378,7 @@ function loadVideo(containerId, videoId) {
 <div id="video-container-7" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-7', 'yC-GGxgtcF8')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/tarrasvineyards.webp" 
+        <img src="/Assets/miniatures_video/tarrasvineyards.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -420,7 +421,7 @@ function loadVideo(containerId, videoId) {
            <div id="video-container-8" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-8', 'hrQlenc6z7Y')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/rippon.webp" 
+        <img src="/Assets/miniatures_video/rippon.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -464,7 +465,7 @@ function loadVideo(containerId, videoId) {
          <div id="video-container-9" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-9', 'EQmsPWSuDCo')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/croshillchef.webp" 
+        <img src="/Assets/miniatures_video/croshillchef.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -509,7 +510,7 @@ function loadVideo(containerId, videoId) {
          <div id="video-container-10" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-10', 'd3fCK-riokw')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/crystalcastle.webp" 
+        <img src="/Assets/miniatures_video/crystalcastle.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -556,7 +557,7 @@ function loadVideo(containerId, videoId) {
          <div id="video-container-11" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-11', '2UpjWOMTic0')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/4wdadventurecentre.webp" 
+        <img src="/Assets/miniatures_video/4wdadventurecentre.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -602,7 +603,7 @@ function loadVideo(containerId, videoId) {
          <div id="video-container-12" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-12', 'Wtyk0hu2p9M')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/gaiaforest1.webp" 
+        <img src="/Assets/miniatures_video/gaiaforest1.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -647,7 +648,7 @@ function loadVideo(containerId, videoId) {
  <div id="video-container-13" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-13', 'TpnqSX3a030')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/opoutere.webp" 
+        <img src="/Assets/miniatures_video/opoutere.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
@@ -692,7 +693,7 @@ function loadVideo(containerId, videoId) {
  <div id="video-container-14" 
      class="group relative w-full aspect-video bg-gray-100 cursor-pointer overflow-hidden"
      onclick="loadVideo('video-container-14', 'Z4DgD-UWbNQ')"> <div class="absolute inset-0 w-full h-full">
-        <img src="Assets/miniatures_video/skatewhanga.webp" 
+        <img src="/Assets/miniatures_video/skatewhanga.webp" 
              class="w-full h-full object-cover md:group-hover:scale-105 transition duration-[700ms] ease-in-out">
         
         <div class="absolute inset-0 bg-black/0 md:group-hover:bg-black/20 transition duration-500"></div>
