@@ -36,23 +36,23 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .masonry-grid {
-            column-count: 2;
-            column-gap: 2rem;
-        }
-        @media (min-width: 768px) {
-            .masonry-grid { column-count: 2; }
-        }
-        @media (min-width: 1024px) {
-            .masonry-grid { column-count: 3; }
-        }
-        
-        .masonry-item {
-            break-inside: avoid;
-            margin-bottom: 2rem;
-            position: relative;
-            display: block;
-        }
+           .masonry-grid {
+    column-count: 3;
+    column-gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .masonry-grid {
+        column-gap: 14px;
+    }
+}
+
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 12px;
+    position: relative;
+    display: block;
+}
     </style>
 
     <script>
@@ -144,7 +144,7 @@ Une collection de moments capturés en voyageant
 
 <!-- AJOUT data-index + onclick -->
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(0)">
-    <img src="/Assets/photography/photo22.jpg" data-index="0" width="900" height="1350" loading="eager" fetchpriority="high" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+    <img src="/Assets/photography/photo22.webp" data-index="0" width="900" height="1350" loading="eager" fetchpriority="high" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
     <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Rob Roy Glacier
@@ -153,7 +153,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(1)">
-<img src="/Assets/photography/photo1.jpg" data-index="1" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo1.webp" data-index="1" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
  <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Piha
@@ -162,7 +162,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(2)">
-<img src="/Assets/photography/drone1.jpg" data-index="2" width="1350" height="759" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/drone1.webp" data-index="2" width="1350" height="759" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Karangahake
@@ -171,7 +171,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(3)">
-<img src="/Assets/photography/photo3.jpg" data-index="3" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo3.webp" data-index="3" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Thames
@@ -180,7 +180,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(4)">
-<img src="/Assets/photography/photo2.jpg" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo2.webp" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Whangamatā
@@ -189,7 +189,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(5)">
-<img src="/Assets/photography/photo18.jpg" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo18.webp" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Aoraki Mout Cook
@@ -198,7 +198,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(6)">
-<img src="/Assets/photography/Drone2.jpg" data-index="4" width="844" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/Drone2.webp" data-index="4" width="844" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Lake Ngaroto
@@ -207,7 +207,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(7)">
-<img src="/Assets/photography/drone4.jpg" data-index="4" width="1350" height="759" loading="eager" fetchpriority="high" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/drone4.webp" data-index="4" width="1350" height="759" loading="eager" fetchpriority="high" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Lake Ngaroto
@@ -216,7 +216,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(8)">
-<img src="/Assets/photography/photo6.jpg" data-index="4" width="1350" height="759" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo6.webp" data-index="4" width="1350" height="759" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Rotorua
@@ -225,7 +225,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(9)">
-<img src="/Assets/photography/clo2.jpg" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/clo2.webp" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Onemana
@@ -234,7 +234,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(10)">
-<img src="/Assets/photography/photo24.jpg" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo24.webp" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Mount Aspiring National Park
@@ -243,7 +243,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(11)">
-<img src="/Assets/photography/photo19.jpg" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo19.webp" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Mount Aspiring National Park
@@ -252,7 +252,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(12)">
-<img src="/Assets/photography/photo16.jpg" data-index="4" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo16.webp" data-index="4" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Aoraki Mout Cook
@@ -261,7 +261,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(13)">
-<img src="/Assets/photography/photo5.jpg" data-index="4" width="1350" height="900" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo5.webp" data-index="4" width="1350" height="900" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Rotorua
@@ -270,7 +270,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(14)">
-<img src="/Assets/photography/photo21.jpg" data-index="4" width="900" height="1350" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo21.webp" data-index="4" width="900" height="1350" loading="eager" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Aoraki Mout Cook
@@ -279,7 +279,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(15)">
-<img src="/Assets/photography/photo4.jpg" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo4.webp" data-index="4" width="1350" height="900" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Coromandel Forest Park
@@ -288,7 +288,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(16)">
-<img src="/Assets/photography/clo1.jpg" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/clo1.webp" data-index="4" width="900" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Onemana
@@ -297,7 +297,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(17)">
-<img src="/Assets/photography/drone3.jpg" data-index="4" width="1350" height="759" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/drone3.webp" data-index="4" width="1350" height="759" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Copenhague
@@ -306,7 +306,7 @@ Une collection de moments capturés en voyageant
 </div>
 
 <div class="masonry-item group relative overflow-hidden bg-gray-100 cursor-pointer" onclick="openLightbox(18)">
-<img src="/Assets/photography/photo25.jpg" data-index="4" width="622" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
+<img src="/Assets/photography/photo25.webp" data-index="4" width="622" height="1350" loading="lazy" decoding="async" class="gallery-img w-full h-auto object-cover group-hover:scale-105 transition duration-[800ms]">
 <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-start opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out bg-gradient-to-t from-black/60 to-transparent">
         <p class="text-[12px] uppercase tracking-[0.3em] font-medium text-white font-heading">
             Queen Charlotte Sound
